@@ -3,7 +3,7 @@ OS: Centos, CP: Vesta
 # 1. Hide PHP
 Find php.ini `php -i | grep "Loaded Configuration File"`
 
-Edit expose_php = Off
+Edit `expose_php = Off`
 
 # 2. Hide NGINX version
 Edit nginx.conf `server_tokens off;`
