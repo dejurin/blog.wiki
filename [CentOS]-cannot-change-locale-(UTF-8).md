@@ -1,4 +1,5 @@
 If you get the following error:
+
 `-bash: warning: setlocale: LC_CTYPE: cannot change locale (UTF-8)`
 
 please open the file /etc/environment and add the lines below:
