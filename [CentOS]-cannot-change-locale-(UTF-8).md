@@ -4,6 +4,7 @@ If you get the following error:
 please open the file /etc/environment and add the lines below:
 
 `LANG=en_US.UTF-8`
+
 `LC_ALL=en_US.UTF-8`
 
 Restart your VPS for changes to apply.
