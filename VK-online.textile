@@ -1,4 +1,4 @@
-<pre><code><pre><code><?php
+<pre><code><?php
 $token  = '1f8b36e06bf6a913ccc4609699f3a996a429ef965d5ded083ef933d779c5645ef8d630cca05463727e253';
 $ch     = curl_init("https://api.vk.com/method/account.setOnline?access_token=".$token);
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
@@ -6,4 +6,4 @@ curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, false);
 curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
 $r = curl_exec($ch);
 var_dump($r);
-curl_close($ch);</code></pre></code></pre>
+curl_close($ch);</code></pre>
