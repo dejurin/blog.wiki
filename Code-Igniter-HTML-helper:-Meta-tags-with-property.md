@@ -5,11 +5,14 @@ array('name' => 'description', 'content' => 'Desc'),
 array('property' => 'og:title', 'content' => 'title')
 );
 meta($meta);
+
 //
-<meta name="description" content="Desc">
-<meta property="og:title" content="title">
 
+> meta name="description" content="Desc"
 
+> meta property="og:title" content="title"
+
+***
     function meta($name = '', $content = '', $type = 'name', $newline = "\n") {
         if ( ! is_array($name)) {
             $name = array(array('name' => $name, 'content' => $content, 'type' => $type, 'newline' => $newline));
@@ -41,3 +44,4 @@ meta($meta);
 
         return $str;
     }
+***
