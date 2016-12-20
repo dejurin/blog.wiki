@@ -1,20 +1,22 @@
-<?php
-if ( ! function_exists('meta'))
-{
-    /**
-     * Generates meta tags from an array of key/values
-     *
-     * @param   array
-     * @param   string
-     * @param   string
-     * @param   string
-     * @return  string
-     */
+Universal solution for OpenGraph and meta html.
+
+$meta = array(
+ array('name' => 'description', 'content' => 'Desc'),
+ array('property' => 'og:title', 'content' => 'title')
+);
+
+meta($meta);
+
+//
+<meta name="description" content="Desc">
+<meta property="og:title" content="title">
+
+
     function meta($name = '', $content = '', $type = 'name', $newline = "\n") {
         if ( ! is_array($name)) {
             $name = array(array('name' => $name, 'content' => $content, 'type' => $type, 'newline' => $newline));
         }
-        elseif (isset($name['name'])) {
+        else if (isset($name['name'])) {
             // Turn single array into multidimensional
             $name = array($name);
         }
@@ -41,4 +43,3 @@ if ( ! function_exists('meta'))
 
         return $str;
     }
-}
