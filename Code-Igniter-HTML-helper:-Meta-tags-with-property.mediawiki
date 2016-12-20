@@ -1,12 +1,10 @@
 Universal solution for OpenGraph and meta html.
 
 $meta = array(
- array('name' => 'description', 'content' => 'Desc'),
- array('property' => 'og:title', 'content' => 'title')
+array('name' => 'description', 'content' => 'Desc'),
+array('property' => 'og:title', 'content' => 'title')
 );
-
 meta($meta);
-
 //
 <meta name="description" content="Desc">
 <meta property="og:title" content="title">
