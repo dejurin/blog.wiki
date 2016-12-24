@@ -1,0 +1,14 @@
+
+// without wwww
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://{HTTP_HOST}%{REQUEST_URI} [L,NE,R=301]
+
+// with www
+RewriteCond %{HTTPS} off
+RewriteRule .* https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} !^www\.
+RewriteRule .* https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+
+https://simonecarletti.com/blog/2016/08/redirect-domain-http-https-www-apache/
