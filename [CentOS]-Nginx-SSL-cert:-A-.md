@@ -1,0 +1,1 @@
+1. openssl dhparam -out /etc/ssl/dh4096.pem 4096

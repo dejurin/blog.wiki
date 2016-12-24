@@ -1,1 +1,0 @@
-1. openssl dhparam -out /etc/ssl/dh2048.pem 2048
