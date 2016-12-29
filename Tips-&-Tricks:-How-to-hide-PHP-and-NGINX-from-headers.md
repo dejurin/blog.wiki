@@ -18,11 +18,11 @@ Check: `curl -I http://www.yoursite.com`
 For this Tricks you should recompile nginx.
 `cd /root`
 
-`wget http://nginx.org/download/nginx-1.8.1.tar.gz`
+`wget http://nginx.org/download/nginx-1.10.2.tar.gz`
 
-`tar -zxvf nginx-1.8.1.tar.gz`
+`tar -zxvf nginx-1.10.2.tar.gz`
 
-`cd nginx-1.8.1`
+`cd nginx-1.10.2`
 
 
 `vi +49 src/http/ngx_http_header_filter_module.c`
