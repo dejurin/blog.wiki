@@ -12,3 +12,9 @@ RewriteRule .* https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 
 https://simonecarletti.com/blog/2016/08/redirect-domain-http-https-www-apache/
+
+bitrix
+
+RewriteEngine On
+RewriteCond %{SERVER_PORT} !^443$
+RewriteRule .* https://example.com/$1 [R,L]
