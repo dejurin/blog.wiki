@@ -13,3 +13,5 @@ statically from the source with nginx by using --with-zlib=<path> option.
 Install: `yum install zlib-devel`
 
 Use for reconfigure: `make clean`
+
+https://www.region-brand.ru/nastrojka-vps/nastrojka-http2-nginx-centos-vesta.html
