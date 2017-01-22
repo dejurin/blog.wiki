@@ -18,3 +18,11 @@ bitrix
 RewriteEngine On
 RewriteCond %{SERVER_PORT} !^443$
 RewriteRule .* https://example.com/$1 [R,L]
+
+all
+
+RewriteEngine On
+RewriteCond %{SERVER_PORT} !^443$
+RewriteRule .* https://armserial.com/$1 [R=301,L]
+RewriteCond %{HTTP_HOST} ^www\.armserial\.com$ [NC]
+RewriteRule ^(.*)$ https://armserial.com/$1 [R=301,L]
