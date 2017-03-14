@@ -17,3 +17,4 @@
 - Сервис для проверки редиректа: https://httpstatus.io/
 - Сервис для проверки HTTP/2: https://tools.keycdn.com/http2-test
 - Сервис для проверки сертификата: https://sslanalyzer.comodoca.com/
+- Создание бесплатного сертификата от letsencrypt: https://getssl.biz/
