@@ -1,0 +1,1 @@
+`iconv -f cp1251 -t utf-8 < file > file.new`
