@@ -28,9 +28,6 @@
 1. Оставить все как есть, и ждать несколько обновлений Янлекс;
 2. Убрать редирект.
 
-## Как установить редирект?
-- Код: https://github.com/dejurin/blog/wiki/htaccess:-redirect-HTTP-to-HTTPS-with-without-WWW
-
 ### В помощь:
 - Сервис для проверки редиректа: https://httpstatus.io/
 - Сервис для проверки HTTP/2: https://tools.keycdn.com/http2-test
