@@ -74,4 +74,6 @@
 > NUMA node0 CPU(s):     0-3
 
 
-## RAM 4 GB
+## RAM 
+
+> 4 GB
