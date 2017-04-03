@@ -15,7 +15,6 @@
         }
         // String - 0.0000040531
 
-***
 
 ## PHP
 
@@ -27,7 +26,6 @@
 
 > Zend Engine v2.6.0, Copyright (c) 1998-2016 Zend Technologies
 
-***
 
 ## Linux 2.6.32-642.15.1.el6.x86_64 #1 SMP Fri Feb 24 14:31:22 UTC 2017 x86_64 x86_64 x86_64 GNU/Linux
 
@@ -75,6 +73,5 @@
 
 > NUMA node0 CPU(s):     0-3
 
-***
 
 ## RAM 4 GB
