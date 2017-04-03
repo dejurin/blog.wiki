@@ -77,13 +77,4 @@
 
 ***
 
-## RAM
-
-> $ free -h
->              total       used       free     shared    buffers     cached
-
-> Mem:          3.7G       3.6G       123M        96K        70M       180M
-
-> -/+ buffers/cache:       3.3G       374M
-
-> Swap:         3.8G       363M       3.5G
+## RAM 4 GB
