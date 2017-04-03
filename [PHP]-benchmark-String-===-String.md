@@ -77,6 +77,8 @@
 
 ***
 
+## RAM
+
 > $ free -h
 >              total       used       free     shared    buffers     cached
 
