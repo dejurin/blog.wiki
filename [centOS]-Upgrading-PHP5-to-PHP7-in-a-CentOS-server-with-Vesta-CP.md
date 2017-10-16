@@ -28,3 +28,5 @@ service php71-php-fpm start
 ```
 ln -s /usr/bin/php70 /usr/bin/php
 ```
+
+Source: https://hasin.me/2015/12/06/upgrading-php-to-php7-0-in-a-centos-server-with-vesta-cp/
