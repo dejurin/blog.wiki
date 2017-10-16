@@ -1,1 +1,0 @@
-https://hasin.me/2015/12/06/upgrading-php-to-php7-0-in-a-centos-server-with-vesta-cp/
