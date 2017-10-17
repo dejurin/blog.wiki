@@ -1,3 +1,4 @@
+# For CentOS 6
 1. First, we need to add the correct REMI repository and enable remi update, remi release and remi-php71 repository.
 ```
 wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
@@ -30,3 +31,7 @@ ln -s /usr/bin/php70 /usr/bin/php
 ```
 
 Source: https://hasin.me/2015/12/06/upgrading-php-to-php7-0-in-a-centos-server-with-vesta-cp/
+
+**UPD** 
+### CentOS 7
+https://vpsguide.net/tutorials/vps-tutorials/update-vestacp-to-php-71-centos/
