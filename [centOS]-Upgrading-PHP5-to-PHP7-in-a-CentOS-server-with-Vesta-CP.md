@@ -32,6 +32,8 @@ ln -s /usr/bin/php70 /usr/bin/php
 
 Source: https://hasin.me/2015/12/06/upgrading-php-to-php7-0-in-a-centos-server-with-vesta-cp/
 
+---
+
 **UPD** 
-### CentOS 7
+# CentOS 7
 https://vpsguide.net/tutorials/vps-tutorials/update-vestacp-to-php-71-centos/
