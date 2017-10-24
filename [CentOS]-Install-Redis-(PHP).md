@@ -1,0 +1,1 @@
+https://www.linuxtweaks.in/install-phpredis-redis-server-in-centos/
