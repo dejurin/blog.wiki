@@ -1,0 +1,1 @@
+``php-cs-fixer fix /path --rules=-@PSR2,@Symfony --using-cache=no``
