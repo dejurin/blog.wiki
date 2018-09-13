@@ -4,11 +4,11 @@
 
 ### BLOCK
 
-`iptables -I INPUT -s 176.36.153.172 -j DROP `
+`iptables -I INPUT -s IP -j DROP `
 
 ### UNBLOCK
 
-`iptables -D INPUT -s 176.36.153.172 -j DROP`
+`iptables -D INPUT -s IP -j DROP`
 
 ---
 Read more: https://www.tecmint.com/find-top-ip-address-accessing-apache-web-server/
