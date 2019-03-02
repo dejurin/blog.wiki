@@ -64,4 +64,6 @@ To stop Memcached:
 
 ```systemctl stop memcached```
 
+***
+
 Source: https://www.liquidweb.com/kb/how-to-install-memcached-on-centos-7/
