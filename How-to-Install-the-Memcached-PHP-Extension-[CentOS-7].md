@@ -1,4 +1,4 @@
-## Step #1 Install Memcached
+## Step 1 Install Memcached
 First, clean-up yum:
 
 ```yum clean all```
@@ -11,7 +11,7 @@ Installing Memcached and related packages is now as simple as running just one c
 
 ```yum -y install memcached```
 
-## Step #2: Configuration of the Memcached Installation
+## Step 2: Configuration of the Memcached Installation
 
 The default configuration file can be found at:
 
