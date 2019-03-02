@@ -1,5 +1,3 @@
-# How to Install the Memcached PHP Extension on CentOS 7
-
 ## Step #1 Install Memcached
 First, clean-up yum:
 
