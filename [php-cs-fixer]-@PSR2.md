@@ -1,1 +1,4 @@
-``php-cs-fixer fix /path --rules=-@PSR2,@Symfony --using-cache=no``
+```
+brew install php-cs-fixer
+php-cs-fixer fix src --rules=-@PSR2,@Symfony --using-cache=no
+```
